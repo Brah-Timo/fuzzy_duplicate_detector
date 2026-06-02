@@ -1,0 +1,45 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  errors:
+    missing_required_param: error
+    missing_return: error
+    dead_code: warning
+    unused_import: warning
+    unused_local_variable: warning
+    invalid_annotation_target: ignore
+
+linter:
+  rules:
+    # Style
+    - always_declare_return_types
+    - always_put_required_named_parameters_first
+    - always_use_package_imports
+    - prefer_single_quotes
+    - sort_constructors_first
+
+    # Safety
+    - avoid_dynamic_calls
+    - avoid_print
+    - avoid_redundant_argument_values
+    - avoid_returning_null_for_future
+    - cancel_subscriptions
+    - unawaited_futures
+
+    # Performance
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_final_fields
+    - prefer_final_locals
+
+    # Clarity
+    - comment_references
+    - flutter_style_todos
+    - lines_longer_than_80_chars
+
+    # Pub
+    - sort_pub_dependencies
